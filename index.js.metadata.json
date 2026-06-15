@@ -1,0 +1,4 @@
+{
+  "summary":  "index.js script containing the core logic for the standalone WhatsApp Bot microservice. It handles connecting to MongoDB, initializing the WhatsApp-Web client, rendering the terminal QR code, polling the database for unsent parent messages, forwarding them, and parsing quoted replies from teachers to save back to the database.",
+  "updatedAt":  "2026-06-15T18:12:16.265502500Z"
+}

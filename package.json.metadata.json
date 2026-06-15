@@ -1,0 +1,4 @@
+{
+  "summary":  "package.json file for the standalone WhatsApp Bot microservice project. It declares dependencies for dotenv, mongodb, qrcode-terminal, and whatsapp-web.js.",
+  "updatedAt":  "2026-06-15T18:12:06.679278Z"
+}

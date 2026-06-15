@@ -1,0 +1,5 @@
+{
+  "summary":  "Comprehensive README.md deployment guide written in Bengali for the teammate, detailing how to set up the standalone WhatsApp bot on an Ubuntu VPS server, install Chromium dependencies, run QR code linking, and keep it alive with PM2.",
+  "updatedAt":  "2026-06-15T18:12:21.942485800Z",
+  "userFacing":  true
+}
